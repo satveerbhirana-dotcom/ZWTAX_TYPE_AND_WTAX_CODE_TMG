@@ -1,0 +1,57 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'TableForWtaxTypeAnd', 
+    typeNamePlural: 'TableForWtaxTypeAnds', 
+    title: {
+      type: #STANDARD, 
+      label: 'Table For Wtax Type And Wtax Code', 
+      value: 'WithholdingTaxType'
+    }
+  }
+}
+annotate view ZI_TableForWtaxTypeAnd with
+{
+  @UI.identification: [ {
+    position: 1 
+  } ]
+  @UI.lineItem: [ {
+    position: 1 
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_TableForWtaxTypeAnd', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'Table For Wtax Type And Wtax Code', 
+    position: 1 
+  } ]
+  WithholdingTaxType;
+  
+  @UI.identification: [ {
+    position: 2 
+  } ]
+  @UI.lineItem: [ {
+    position: 2 
+  } ]
+  WtaxTypeName;
+  
+  @UI.identification: [ {
+    position: 3 , 
+    label: 'WithholdingTaxCode'
+  } ]
+  @UI.lineItem: [ {
+    position: 3 , 
+    label: 'WithholdingTaxCode'
+  } ]
+  WithholdingTaxCode;
+  
+  @UI.identification: [ {
+    position: 4 , 
+    label: 'WtaxCodeName'
+  } ]
+  @UI.lineItem: [ {
+    position: 4 , 
+    label: 'WtaxCodeName'
+  } ]
+  WtaxCodeName;
+}

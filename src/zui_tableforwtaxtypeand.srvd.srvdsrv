@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_TableForWtaxTypeAnd_S'
+define service ZUI_TABLEFORWTAXTYPEAND {
+  expose ZI_TABLEFORWTAXTYPEAND_S as TableForWtaxTypeAll;
+  expose ZI_TABLEFORWTAXTYPEAND as TableForWtaxTypeAnd;
+}
